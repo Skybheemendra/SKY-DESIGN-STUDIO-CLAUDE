@@ -1,0 +1,6 @@
+{
+  "name": "Sky Design Studio",
+  "description": "Architecture & Interior Design firm featuring a curated marketplace of free downloadable house plans with images, PDFs, and CAD drawings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
